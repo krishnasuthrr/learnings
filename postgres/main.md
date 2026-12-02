@@ -65,6 +65,22 @@ Every backend app revolves around one fundamental entity: **'Data'**
     - Critical cases
 
 
+### Schema Design
+
+One of the most important processes which involves:
+- understanding the **product**
+- knowing what **entities** are we dealing with
+- ⭐ taking **decisions** and **tradeoffs** based on **requirements**: understanding, observing and preparing for most possible important **cases**
+- ⭐ ...understanding cases and observing what **types of operations** will be done on the data/entity: such as: CRUD, searching, filtering, joins etc. and designing the DB for the best performance and efficiency
+
+### Observability and Maintanance
+
+- The most important skill
+- overall emphasis on: Security, Performance, Efficiency, Optimization
+- ⭐ Edge case identification, preparation and actions
+- what happens under the hood? understanding complete end to end logical flow of data
+
+
 ### Your 7-day calendar (90–120 min/day)
 
 | Day | Topic | Details | Deliverable |

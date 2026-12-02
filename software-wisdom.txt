@@ -1,0 +1,7 @@
+
+What Companies Actually Expect from a Student with Zero Experience
+
+Nobody in a healthy engineering team expects a student with zero experience to know everything end-to-end. When companies interview students or fresh graduates, they are looking for trajectory, not a finished product:
+• Can you build something real from start to finish? Even a small, messy app that actually works and solves a real problem beats five half-finished buzzword projects.
+• Can you explain your decisions? Why did you pick this database? What was the hardest bug you hit, and how did you fix it?
+• Are you coachable and curious? Do you listen to feedback, ask good questions, and genuinely care about crafting good software?

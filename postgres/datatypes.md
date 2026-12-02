@@ -5,7 +5,7 @@
     1. **INTEGER(4B), BIGINT(8B)**: sequential, numeric, auto incrementing.
         - Adv: small, fast indexing
         - Disadv: predictable due to being sequential, vulnerable if exposed to apis/urls
-    2. **UUID(16B0)**: eg. 550e8400-e29b-41d4-a716-446655440000 - generated cryptographically, chances of getting the same uuid is practically 0
+    2. **UUID(16B)**: eg. 550e8400-e29b-41d4-a716-446655440000 - generated cryptographically, chances of getting the same uuid is practically 0
         - Adv: complex, unpredictable, hence safe for apis and urls
         - Disadv: larger than integers, occupy more space in disk, slower R/W, indexing large number of rows becomes slow and performance heavy
 
